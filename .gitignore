@@ -28,7 +28,6 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
-.env
 # PyInstaller
 #  Usually these files are written by a python script from a template
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
@@ -123,7 +122,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -171,7 +169,6 @@ miner.db
 validator.db
 cli_errors.log
 games_data.json
-.env
 miner.sh
 validator.sh
 bettensor/utills/print_db.py
@@ -190,3 +187,5 @@ interfaces/key.pem
 bettensor_backup*
 interfaces/cert.pem
 interfaces/key.pem
+config.bat
+node_modules
